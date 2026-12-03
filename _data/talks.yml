@@ -122,16 +122,16 @@
   abstract: >
     No talk, Thanksgiving!
 
-- date: 2026-12-01
-  speaker: "tbd"
-  affiliation: ""
-  title:
-  abstract: >
-    Let us know if you'd like to speak!
+# - date: 2026-12-01
+#   speaker: "tbd"
+#   affiliation: ""
+#   title:
+#   abstract: >
+#     Let us know if you'd like to speak!
 
 - date: 2026-12-08
-  speaker: "tbd"
-  affiliation: ""
-  title:
+  speaker: "Smita Rajan"
+  affiliation: "UC-Berkeley"
+  title: An enriched count of hyperflexes in a pencil of plane quartics and related problems
   abstract: >
-    Let us know if you'd like to speak!
+    It is a classical result in enumerative geometry that in a general pencil of plane quartics, 60 members have a hyperflex. In this talk, I will discuss a quadratically enriched refinement of this count and provide an interpretation of the $\mathbb{A}^1$ local index through Levine's quadratic Riemann-Hurwitz formula.  I will then explain how one can use weighted bundles of principal parts to obtain enriched counts of special members in a linear series of hypersurfaces in projective space. Since the relevant bundles are not always relatively orientable, I will present a combinatorial criterion that determines when relative orientability holds.
