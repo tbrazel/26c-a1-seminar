@@ -130,8 +130,15 @@
 #     Let us know if you'd like to speak!
 
 - date: 2026-12-08
+  speaker: "Longke Tang"
+  title: 'The $\mathbf{P}^1$-motivic Gysin map'
+  abstract: >
+    For smooth manifolds, the Gysin map of a closed immersion is defined as the cohomology applied on the Pontryagin–Thom collapse map, which collapses the ambient manifold to the one-point compactification of the tubular neighborhood of the closed submanifold. In this talk, I will present a version of the Pontryagin–Thom collapse map in Annala–Hoyois–Iwasa's $\mathbf{P}^1$-motivic spectra, using a compactified deformation to the normal cone. This yields the Gysin map for all known or unknown cohomology theories with $\mathbf{P}^1$-homotopy invariance, including étale, Hodge, crystalline, prismatic, etc. If time permits, I will also survey applications of my Gysin map to more concrete questions, as well as some future directions.
+
+- date: 2026-12-08
   speaker: "Smita Rajan"
   affiliation: "UC-Berkeley"
+  time: "1:00–2:00 pm"
   title: An enriched count of hyperflexes in a pencil of plane quartics and related problems
   abstract: >
     It is a classical result in enumerative geometry that in a general pencil of plane quartics, 60 members have a hyperflex. In this talk, I will discuss a quadratically enriched refinement of this count and provide an interpretation of the $\mathbb{A}^1$ local index through Levine's quadratic Riemann-Hurwitz formula.  I will then explain how one can use weighted bundles of principal parts to obtain enriched counts of special members in a linear series of hypersurfaces in projective space. Since the relevant bundles are not always relatively orientable, I will present a combinatorial criterion that determines when relative orientability holds.
